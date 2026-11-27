@@ -48,6 +48,15 @@ Algunos recursos de terceros que usa el juego no se pueden redistribuir en un re
 
 El juego incluye un modo PRUEBA que se usó para el estudio del TFG y que envía datos anónimos de la partida a un formulario. La clave con la que se firman esos datos (`Assets/Resources/StudyKey.txt`) no está incluida en el repositorio, por lo que desde el editor el juego funciona con normalidad, pero no puede enviar datos.
 
+## Documentación
+
+- **[Memoria_Overleaf.zip](Memoria_Overleaf.zip)** · El proyecto de LaTeX de la memoria del TFG, tal y como está en Overleaf.
+- **[GAME_DESIGN_MASTER.md](GAME_DESIGN_MASTER.md)** · El documento maestro de diseño y arquitectura del juego. Recoge qué sistemas están hechos, el plan de trabajo con sus hitos, la arquitectura general y cómo funciona cada sistema por dentro: el `BeatManager`, el movimiento, la energía y la jeringuilla, la puntuación, la tienda, los contratos y la muerte y reaparición.
+- **[BEAT_TRACKING.md](BEAT_TRACKING.md)** · Cómo se detecta automáticamente el tempo de una canción sin usar librerías externas, y los resultados con la música del juego.
+- **[ESTUDIO_FORMULARIOS.md](ESTUDIO_FORMULARIOS.md)** · Cómo funciona el modo PRUEBA del estudio con jugadores: el formulario oculto que rellena el propio juego, el cuestionario final, cómo exportar y repartir el juego, la ética y la protección de datos, la seguridad al publicarlo en itch.io y cómo ver los datos recogidos.
+- **[Analisis/analisis_estudio.ipynb](Analisis/analisis_estudio.ipynb)** · El cuaderno de Jupyter con el análisis de los datos del estudio.
+- **[Diagramas_para_transcribir/](Diagramas_para_transcribir)** · Los diagramas del proyecto: arquitectura, clases, casos de uso, bucle del juego, estados del jefe y del tutorial, y las secuencias del clic y del inicio de la partida.
+
 ## Estructura
 
 ```
