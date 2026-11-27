@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/cabecera.gif" alt="INF-HARTO" width="100%"></p>
+
 # INF-HARTO
 
 INF-HARTO es un juego rítmico en primera persona desarrollado como Trabajo Fin de Grado del Grado en Ingeniería Informática de la Universidad de Granada.
